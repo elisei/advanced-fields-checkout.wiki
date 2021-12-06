@@ -1,4 +1,4 @@
-O suporte ao módulo é feito via abertura de [Issues](issues).
+O suporte ao módulo é feito via abertura de [Issues](/issues).
 
 ## Qual o suporte oferecido
 
