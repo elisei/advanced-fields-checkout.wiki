@@ -1,6 +1,6 @@
 # Advanced Fields
 
-Seja bem-vind@s a nossa Wiki!
+Seja bem-vindo a nossa Wiki!
 
 ## Screenshots
 - [Configurações Disponíveis](wiki/Screenshots#configurações-disponíveis)
