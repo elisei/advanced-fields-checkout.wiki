@@ -16,10 +16,7 @@ Seja bem-vind@s a nossa Wiki!
 ## Como configurar
 - [Acesse a o painel de configurações](wiki/Configurações#acesse-a-o-painel-de-configurações)
 - [Acesse na guia O2TI o módulo](wiki/Configurações#acesse-na-guia-o2ti-o-módulo)
-- [Escolha em qual campo deseja validar](wiki/Configurações#escolha-em-qual-campo-deseja-validar)
-  - [Em qual campo é recomendado implementar a validação?](wiki/Configurações#em-qual-campo-é-recomendado-implementar-a-validação)
-- [Configurando o VatId](wiki/Configurações#configurando-o-vatid)
-- [Configurando o Taxvat](wiki/Configurações#configurando-o-taxvat)
+- [Personalize a sua configuração](wiki/Configurações#personalize-a-sua-configuração)
 
 ## Como obter suporte
 - [Qual o suporte oferecido](wiki/Como-obter-suporte#qual-o-suporte-oferecido)
