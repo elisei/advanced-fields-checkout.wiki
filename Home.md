@@ -4,8 +4,9 @@ Seja bem-vind@s a nossa Wiki!
 
 ## Screenshots
 - [Configurações Disponíveis](wiki/Screenshots#configurações-disponíveis)
-- [Validação para o VatId](wiki/Screenshots#validação-para-vatid)
-- [Validação para TaxVat](wiki/Screenshots#valida%C3%A7%C3%A3o-para-taxvatt)
+- [Tamanho de campos](wiki/Screenshots#tamanho-de-campos)
+- [Autocomplete](wiki/Screenshots#autocomplete)
+- [Placeholder](wiki/Screenshots#placeholder)
 
 ## Como instalar
 - [Via Composer](wiki/Instala%C3%A7%C3%A3o#via-composer)
