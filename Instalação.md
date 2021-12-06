@@ -2,6 +2,8 @@
 Antes de prosseguir com sua instalação recomendamos a verificação da [compatibilidade](wiki/Instalação#compatibilidades) de sua versão.
 
 ## Via composer
+> :warning: **Atenção**: esse módulo tem versões específicas para Magento 2.3.x e 2.4.x
+
 <details>
 <summary>Magento 2.4.x</summary>
 <p>
@@ -33,6 +35,8 @@ E se seu site estiver em produção faça o deploy de conteúdo
 bin/magento setup:static:deploy
 ```
 ## Instalação Manual (upload de arquivos)
+> :warning: **Atenção**: esse módulo tem versões específicas para Magento 2.3.x e 2.4.x
+
 Faça o download do módulo
 <details>
 <summary>Download para versões Magento 2.4.x</summary>
